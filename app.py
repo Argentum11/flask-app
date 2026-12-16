@@ -5,6 +5,7 @@ from v2 import v2_bp
 import uuid
 import time
 
+
 app = Flask(__name__)
 app.config.from_object("config.DevelopmentConfig")
 app.register_blueprint(v1_bp, url_prefix="/v1")
