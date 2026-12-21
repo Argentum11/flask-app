@@ -4,10 +4,12 @@ from v2 import v2_bp
 
 import uuid
 import time
+from flask_session import Session
 
 
 app = Flask(__name__)
 app.config.from_object("config.DevelopmentConfig")
+Session(app)
 app.register_blueprint(v1_bp, url_prefix="/v1")
 app.register_blueprint(v2_bp, url_prefix="/v2")
 
